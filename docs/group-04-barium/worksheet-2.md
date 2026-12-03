@@ -67,9 +67,9 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
+| 1 |Teacher |The one who gives the activity.|
+| 2 |Student |The one who receives activities and tasks from the teachers and submits the outputs.|
+| 3 |Activity |The object to be handed out by the teacher and completed by the students.  |
 | 4 | | |
 | 5 | | |
 
