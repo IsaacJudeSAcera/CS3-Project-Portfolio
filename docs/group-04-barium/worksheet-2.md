@@ -18,13 +18,7 @@ If you were going to create a program for this process, what things would the pr
 | 1 |Teacher |Creates worksheets/activities and receives submissions from the pigeon hole. |
 | 2 |Student |Completes the activities/worksheets. Contains grade level and submission status. |
 | 3 |Worksheet |The creation of the teacher to be completed and submitted by the student. |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+
 
 ### Object Evaluation
 
@@ -98,7 +92,7 @@ Gives and collects assessments
 
 | Method Name | What does it do? |
 |---|---|
-|Give AssessmentGive assessment to student|
+|Give Assessment to student| |
 |Collect assessment|Collect assessment from pigeon hole|
 
 
