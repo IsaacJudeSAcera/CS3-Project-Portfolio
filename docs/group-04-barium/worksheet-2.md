@@ -42,7 +42,7 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
+| 1 |Student |Does |Worksheet |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
@@ -98,7 +98,7 @@ Gives and collects worksheets
 |Get grade level |Gets grade level|
 |Set grade level |Sets grade level|
 |Give worksheet to student |Gives the work to the student to be done |
-|Collect worksheet    |Collect worksheet from pigeon hole|
+|Collect worksheet    |Collect worksheet from pigeon hole, if the pigeon hole available|
 
 
 ---
@@ -127,7 +127,7 @@ Be the one doing the homework
 |Set Grade level |Sets grade level |
 |Get Grade level |Gets grade level |
 |Do worksheet |Check if the worksheet is actually assigned to the student, makes the student finish the worksheet, marks it done |
-|Pass worksheet | Passes worksheet to the pigeon hole
+|Pass worksheet |Passes worksheet to the pigeon hole, if the pigeon hole is available|
 
 
 ---
