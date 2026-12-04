@@ -92,8 +92,8 @@ Gives and collects assessments
 
 | Method Name | What does it do? |
 |---|---|
-|Give Assessment to student| |
-|Collect assessment|Collect assessment from pigeon hole|
+|Give Assessment to student |Gives the work to the student to be done |
+|Collect assessment    |Collect assessment from pigeon hole|
 
 
 ---
