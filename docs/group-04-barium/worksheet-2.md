@@ -43,14 +43,7 @@ Determine how your identified objects interact with one another.
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
 | 1 |Student |Does |Worksheet |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-
+| 2 |Teacher |Gives |Worksheet |
 ---
 
 ## Part 3. Identify Possible Classes
@@ -98,7 +91,7 @@ Gives and collects worksheets
 |Get grade level |Gets grade level|
 |Set grade level |Sets grade level|
 |Give worksheet to student |Gives the work to the student to be done |
-|Collect worksheet    |Collect worksheet from pigeon hole, if the pigeon hole available|
+|Collect worksheet    |Collect worksheet from pigeon hole, if the pigeon hole is available|
 
 
 ---
@@ -172,11 +165,8 @@ Determine how your identified classes are related to one another.
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
 | 1 |Student |Association |Worksheet |Student does worksheet, worksheet remains independent |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 2 |Teacher |Association |Worksheet |Teacher gives the worksheet to students, worksheet remains independent |
+
 
 ### Relationship Types
 
