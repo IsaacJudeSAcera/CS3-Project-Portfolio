@@ -77,7 +77,7 @@ Analyze the attributes and methods of each identified class.
 **Class Name:** Teacher
 
 **Purpose:**  
-Gives and collects assessments 
+Gives and collects worksheets 
 
 #### Attributes
 
@@ -97,8 +97,8 @@ Gives and collects assessments
 |Set subject |Sets subject|
 |Get grade level |Gets grade level|
 |Set grade level |Sets grade level|
-|Give Assessment to student |Gives the work to the student to be done |
-|Collect assessment    |Collect assessment from pigeon hole|
+|Give worksheet to student |Gives the work to the student to be done |
+|Collect worksheet    |Collect worksheet from pigeon hole|
 
 
 ---
@@ -126,13 +126,14 @@ Be the one doing the homework
 |Name setter |Sets name |
 |Set Grade level |Sets grade level |
 |Get Grade level |Gets grade level |
-|Do Assessment |Check if the assessment is actually assigned to the student, makes the student finish the assessment, marks it done |
+|Do worksheet |Check if the worksheet is actually assigned to the student, makes the student finish the worksheet, marks it done |
+|Pass worksheet | Passes worksheet to the pigeon hole
 
 
 ---
 ### Class No. 3
 
-*Class Name:** Assesment
+*Class Name:** Worksheet
 
 **Purpose:**  
 The thing the teacher gives to the students to do
@@ -141,9 +142,9 @@ The thing the teacher gives to the students to do
 
 | Attribute | Description |
 |:---|---|
-|Name |Identifies the assesment |
-|Subject| The assesment's subject|
-|Is Done? |Identifies if the assessment is done by the student|
+|Name |Identifies the worksheet |
+|Subject| The worksheet's subject|
+|Is Done? |Identifies if the worksheet is done by the student|
 |Owner Student| Identifies who is assigned this piece of work|
 
 #### Methods
@@ -156,9 +157,7 @@ The thing the teacher gives to the students to do
 |Set subject| Sets subject|
 |Owner Getter| Gets owner|
 |Owner Setter| Sets owner|
-|Uncomplete| Unmarks the assessment as done|
-
-
+|Uncomplete| Unmarks the worksheet as done|
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
@@ -172,7 +171,7 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
+| 1 |Student |Association |Worksheet |Student does worksheet, worksheet remains independent |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
