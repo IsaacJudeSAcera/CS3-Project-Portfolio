@@ -91,6 +91,12 @@ Gives and collects assessments
 
 | Method Name | What does it do? |
 |---|---|
+|Set name|Sets name |
+|Get name|Gets name |
+|Get subject |Gets subject|
+|Set subject |Sets subject|
+|Get grade level |Gets grade level|
+|Set grade level |Sets grade level|
 |Give Assessment to student |Gives the work to the student to be done |
 |Collect assessment    |Collect assessment from pigeon hole|
 
@@ -99,30 +105,60 @@ Gives and collects assessments
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** Student
 
 **Purpose:**  
-__________________________________________________
+Be the one doing the homework
 
 #### Attributes
 
 | Attribute | Description |
-|---|---|
-| | |
-| | |
-| | |
-| | |
+|:---|---|
+|Name |Identifies the student |
+|Grade Level |The grade level of the student |
+
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|Name Getter |Gets name |
+|Name setter |Sets name |
+|Set Grade level |Sets grade level |
+|Get Grade level |Gets grade level |
+|Do Assessment |Check if the assessment is actually assigned to the student, makes the student finish the assessment, marks it done |
+
 
 ---
+### Class No. 3
+
+*Class Name:** Assesment
+
+**Purpose:**  
+The thing the teacher gives to the students to do
+
+#### Attributes
+
+| Attribute | Description |
+|:---|---|
+|Name |Identifies the assesment |
+|Subject| The assesment's subject|
+|Is Done? |Identifies if the assessment is done by the student|
+|Owner Student| Identifies who is assigned this piece of work|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|Name Getter| Gets name|
+|Name setter| Sets name|
+|Get subject| Gets subject|
+|Set subject| Sets subject|
+|Owner Getter| Gets owner|
+|Owner Setter| Sets owner|
+|Uncomplete| Unmarks the assessment as done|
+
+
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
