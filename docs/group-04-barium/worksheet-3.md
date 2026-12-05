@@ -25,8 +25,7 @@ Your diagram should include:
 |---|---|---|
 | Teacher | The one who gives the activity. | The class is needed to give and receive activities from a student |
 | Student  | The one who receives activities and tasks from the teachers and submits the outputs. | It is needed to receive the activities that the teacher gives, and submit them back. |
-| Activity | The object to be handed out by the teacher and completed by the students.
- | It is needed because the objects under this class are used by both teachers and students. |
+| Activity | The object to be handed out by the teacher and completed by the students.| It is needed because the objects under this class are used by both teachers and students. |
 
 #### B. Explain Your Relationships
 
