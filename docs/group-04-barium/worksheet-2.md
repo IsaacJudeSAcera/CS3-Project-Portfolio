@@ -70,7 +70,7 @@ Analyze the attributes and methods of each identified class.
 **Class Name:** Teacher
 
 **Purpose:**  
-Gives and collects worksheets 
+Gives and collects the worksheets from students.
 
 #### Attributes
 
@@ -101,7 +101,7 @@ Gives and collects worksheets
 **Class Name:** Student
 
 **Purpose:**  
-Be the one doing the homework
+Be the one doing the receiving the homework, completes it, and submits it back.
 
 #### Attributes
 
@@ -129,7 +129,7 @@ Be the one doing the homework
 *Class Name:** Worksheet
 
 **Purpose:**  
-The thing the teacher gives to the students to do
+The activity that the teachers gives to the students as homework or assessments, and can be received back after the students submits.
 
 #### Attributes
 
