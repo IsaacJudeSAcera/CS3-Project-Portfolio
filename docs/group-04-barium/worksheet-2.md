@@ -84,12 +84,12 @@ Gives and collects the worksheets from students.
 
 | Method Name | What does it do? |
 |---|---|
-|Set name|Sets name |
-|Get name|Gets name |
-|Get subject |Gets subject|
-|Set subject |Sets subject|
-|Get grade level |Gets grade level|
-|Set grade level |Sets grade level|
+|Set name|Sets the name |
+|Get name|Gets the name |
+|Get subject |Gets the subject|
+|Set subject |Sets the subject|
+|Get grade level |Gets the grade level|
+|Set grade level |Sets the grade level|
 |Give worksheet to student |Gives the work to the student to be done |
 |Collect worksheet    |Collect worksheet from pigeon hole, if the pigeon hole is available|
 
