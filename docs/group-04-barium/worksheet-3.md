@@ -14,6 +14,9 @@ Your diagram should include:
 - Relationships
 - Appropriate UML notation
 - Multiplicity/cardinality, where appropriate
+  <img width="1086" height="762" alt="image" src="https://github.com/user-attachments/assets/69966bae-437d-4f65-9dc3-3f5e9164db35" />
+
+
 
 ---
 
