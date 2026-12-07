@@ -34,10 +34,10 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
+| Association | All relationships between these classes are association because they interact with one another |
 |  |  |
 |  |  |
 
 #### C. Overall Design Explanation
+In this proposed system the teacher class starts by creating a worksheet object then handing it to the student to complete and submit, then the student receives and interacts with the worksheet. Finally the worksheet is marked as complete and submitted to the teacher for grading.
 
-Explain briefly how your classes work together in your proposed system.
